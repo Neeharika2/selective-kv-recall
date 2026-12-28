@@ -1,0 +1,15 @@
+split,method,n,covered_pct,value_pct,exact_pct,forced_set_pct,wins_vs_M2,losses_vs_M2,cap_pct,mean_index_bytes
+original,name,50,100,98.0,0,0,49,0,2.0,273
+original,name_field,50,100,98.0,0,0,49,0,0,273
+original,M2,50,0,0,0,0,0,0,0,3268608
+original,hybrid,50,100,96.0,0,100,48,0,0,3268881
+original,forced,50,100,96.0,0,100,48,0,0,
+original,never,50,0,0,0,0,0,0,0,
+original,full,50,100,76.0,0,0,38,0,0,
+fresh,name,50,10.0,12.0,0,0,6,1,32.0,858.52
+fresh,name_field,50,100,68.0,0,0,33,0,28.0,858.52
+fresh,M2,50,2.0,2.0,0,2.0,0,0,10.0,3514368
+fresh,hybrid,50,100,72.0,0,100,35,0,2.0,3515226.52
+fresh,forced,50,100,72.0,0,100,35,0,2.0,
+fresh,never,50,0,0,0,0,0,1,40.0,
+fresh,full,50,100,48.0,2.0,0,23,0,0,

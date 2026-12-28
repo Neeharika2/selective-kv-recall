@@ -1,0 +1,19 @@
+{
+  "id": "neeharika1220/kv-e43-entity-recall",
+  "title": "KV E43 Entity Recall",
+  "code_file": "E43.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen2.5/Transformers/0.5b-instruct/1"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

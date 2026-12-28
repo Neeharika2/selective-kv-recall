@@ -1,0 +1,19 @@
+{
+  "id": "neeharika1220/kv-e45-system-retention",
+  "title": "KV E45 System Retention",
+  "code_file": "E45.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen-3/Transformers/4b/1"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

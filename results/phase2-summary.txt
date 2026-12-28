@@ -1,0 +1,10 @@
+results/recall.oracle.json cpu 10 questions
+Token F1 (%) {'never': 10.0, 'always': 30.0, 'gated': 10.0, 'full': 60.0}
+Triggers 0
+Missing mass estimates [0.06326, 0.06576, 0.06475, 0.06429, 0.06301, 0.06319, 0.06246, 0.06566, 0.06329, 0.06459]
+Mean mass recall {'mass4': 0.3998, 'recent4': 0.0288, 'oracle4': 0.4804}
+Spearman -0.0303030303030303
+results/locomo.json cpu 10 questions
+Token F1 (%) {'never': 3.78, 'always': 2.53, 'gated': 3.78}
+Triggers 0
+Missing mass estimates [0.13071, 0.15526, 0.14902, 0.13738, 0.15144, 0.14256, 0.14534, 0.13851, 0.13171, 0.15147]

@@ -1,0 +1,4 @@
+dataset,scope,n,mass4,vs_recent,spearman,H2_screen
+locomo,all,100,0.188484,7.040512,0.647153,False
+custom,all,50,0.331571,19.330186,0.565714,False
+custom,short_pass,50,0.331571,19.330186,0.565714,False

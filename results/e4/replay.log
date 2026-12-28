@@ -1,0 +1,5 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device cpu 2.8.0+cpu 4.57.3
+What is the badge color for Sage Lake Park? ruby
+Tokens in reported prefix 8
+CPU FP32 9741 tokens, full cache, 32-token limit: 'the badge color for sage lake park is ruby'

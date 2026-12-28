@@ -1,0 +1,9 @@
+method,k,n,covered,exact_pct,value_pct,capped,prior_differences,M2_wins,M2_losses,M2_gain_pp,control_wins,control_losses,control_gain_pp
+full,,50,50,0,76.0,0,0,,,,,,
+never,,50,0,0,0,0,0,,,,,,
+M2,4,50,0,0,0,0,0,,,,,,
+forced,4,50,50,0,96.0,0,0,48,0,96.0,48,0,96.0
+control,4,50,0,0,0,0,0,,,,,,
+M2,8,50,0,0,0,0,0,,,,,,
+forced,8,50,50,0,94.0,0,0,47,0,94.0,47,0,94.0
+control,8,50,0,0,0,0,0,,,,,,

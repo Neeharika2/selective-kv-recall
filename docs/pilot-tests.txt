@@ -1,0 +1,8 @@
+test_gate (test_recall.Tests.test_gate) ... ok
+test_restore (test_recall.Tests.test_restore) ... ok
+test_shares (test_recall.Tests.test_shares) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.392s
+
+OK

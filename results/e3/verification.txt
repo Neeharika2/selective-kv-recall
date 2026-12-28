@@ -1,0 +1,33 @@
+Matched prior CPU pilot and label outputs for all 10 prompts.
+10 questions checked across 11 conditions.
+100 questions checked across 11 conditions.
+M1 old gains 3 losses 1
+M1 both gains 0 losses 0
+M1 all gains 4 losses 2
+M3 old gains 0 losses 4
+M3 both gains 0 losses 0
+M3 all gains 0 losses 4
+M4 old gains 6 losses 5
+M4 both gains 0 losses 0
+M4 all gains 7 losses 7
+M5 old gains 6 losses 4
+M5 both gains 0 losses 0
+M5 all gains 6 losses 4
+M6 old gains 9 losses 3
+M6 both gains 0 losses 0
+M6 all gains 11 losses 5
+oracle old gains 24 losses 2
+oracle both gains 0 losses 0
+oracle all gains 26 losses 3
+Two-colour diagnostic, exact ordered words ignoring punctuation, out of 20
+M1 0
+M2 0
+M3 0
+M4 1
+M5 0
+M6 2
+oracle 4
+recent 0
+random 1
+never 0
+full 4

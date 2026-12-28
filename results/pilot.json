@@ -1,0 +1,217 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n": 5741,
+  "offloaded": 69,
+  "rows": [
+    {
+      "name": "Ada",
+      "gold": "red",
+      "predictions": {
+        "full": "red",
+        "never": "blue",
+        "random": "black",
+        "recent": "blue",
+        "oracle": "red",
+        "evidence": "red"
+      },
+      "top": [
+        0,
+        5,
+        10,
+        44
+      ],
+      "evidence": 0,
+      "missing": 0.1905958354473114,
+      "mass4": 0.5532649159431458
+    },
+    {
+      "name": "Ben",
+      "gold": "blue",
+      "predictions": {
+        "full": "blue",
+        "never": "blue",
+        "random": "blue",
+        "recent": "blue",
+        "oracle": "blue",
+        "evidence": "blue"
+      },
+      "top": [
+        0,
+        5,
+        10,
+        44
+      ],
+      "evidence": 5,
+      "missing": 0.19800831377506256,
+      "mass4": 0.5074825882911682
+    },
+    {
+      "name": "Cal",
+      "gold": "green",
+      "predictions": {
+        "full": "yellow",
+        "never": "blue",
+        "random": "green",
+        "recent": "blue",
+        "oracle": "green",
+        "evidence": "green"
+      },
+      "top": [
+        0,
+        5,
+        10,
+        44
+      ],
+      "evidence": 10,
+      "missing": 0.1990501582622528,
+      "mass4": 0.4897553026676178
+    },
+    {
+      "name": "Dan",
+      "gold": "yellow",
+      "predictions": {
+        "full": "yellow",
+        "never": "blue",
+        "random": "yellow",
+        "recent": "blue",
+        "oracle": "yellow",
+        "evidence": "yellow"
+      },
+      "top": [
+        0,
+        5,
+        10,
+        16
+      ],
+      "evidence": 16,
+      "missing": 0.19944266974925995,
+      "mass4": 0.48364144563674927
+    },
+    {
+      "name": "Eli",
+      "gold": "purple",
+      "predictions": {
+        "full": "purple",
+        "never": "blue",
+        "random": "white",
+        "recent": "blue",
+        "oracle": "purple",
+        "evidence": "purple"
+      },
+      "top": [
+        0,
+        5,
+        21,
+        44
+      ],
+      "evidence": 21,
+      "missing": 0.1993035078048706,
+      "mass4": 0.4699258804321289
+    },
+    {
+      "name": "Fay",
+      "gold": "orange",
+      "predictions": {
+        "full": "yellow",
+        "never": "blue",
+        "random": "blue",
+        "recent": "blue",
+        "oracle": "green",
+        "evidence": "orange"
+      },
+      "top": [
+        0,
+        5,
+        44,
+        10
+      ],
+      "evidence": 27,
+      "missing": 0.20042847096920013,
+      "mass4": 0.45792287588119507
+    },
+    {
+      "name": "Gus",
+      "gold": "black",
+      "predictions": {
+        "full": "purple",
+        "never": "blue",
+        "random": "black",
+        "recent": "blue",
+        "oracle": "purple",
+        "evidence": "blue"
+      },
+      "top": [
+        0,
+        5,
+        44,
+        21
+      ],
+      "evidence": 32,
+      "missing": 0.19906584918498993,
+      "mass4": 0.45261234045028687
+    },
+    {
+      "name": "Hal",
+      "gold": "white",
+      "predictions": {
+        "full": "white",
+        "never": "blue",
+        "random": "brown",
+        "recent": "blue",
+        "oracle": "white",
+        "evidence": "white"
+      },
+      "top": [
+        0,
+        38,
+        44,
+        5
+      ],
+      "evidence": 38,
+      "missing": 0.19952376186847687,
+      "mass4": 0.46319085359573364
+    },
+    {
+      "name": "Ivy",
+      "gold": "pink",
+      "predictions": {
+        "full": "pink",
+        "never": "green",
+        "random": "yellow",
+        "recent": "green",
+        "oracle": "pink",
+        "evidence": "pink"
+      },
+      "top": [
+        0,
+        44,
+        5,
+        10
+      ],
+      "evidence": 44,
+      "missing": 0.1962873637676239,
+      "mass4": 0.4702434241771698
+    },
+    {
+      "name": "Jan",
+      "gold": "brown",
+      "predictions": {
+        "full": "pink",
+        "never": "blue",
+        "random": "blue",
+        "recent": "blue",
+        "oracle": "pink",
+        "evidence": "brown"
+      },
+      "top": [
+        0,
+        44,
+        5,
+        50
+      ],
+      "evidence": 50,
+      "missing": 0.20024827122688293,
+      "mass4": 0.4561192989349365
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "neeharika1220/kv-recall-t4-measurements",
+  "title": "KV Recall T4 Measurements",
+  "code_file": "measure.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [
+    "qwen-lm/qwen2.5/Transformers/0.5b-instruct/1"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

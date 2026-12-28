@@ -1,0 +1,9 @@
+Qwen/Qwen2.5-0.5B-Instruct 5741 history tokens, 69 offloaded chunks
+full 6 / 10
+never 1 / 10
+random 4 / 10
+recent 1 / 10
+oracle 7 / 10
+evidence 9 / 10
+Evidence start chunk in top 4 8 / 10
+Mean oracle mass recall 48.04%

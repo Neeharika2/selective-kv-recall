@@ -1,0 +1,72 @@
+pilot all 10 questions
+M1 3 correct | evidence % 30.0 | mass % 42.34
+M2 3 correct | evidence % 30.0 | mass % 39.98
+M3 2 correct | evidence % 20.0 | mass % 39.63
+M4 4 correct | evidence % 40.0 | mass % 45.0
+M5 4 correct | evidence % 50.0 | mass % 40.43
+M6 5 correct | evidence % 60.0 | mass % 47.19
+oracle 7 correct | evidence % 80.0 | mass % 48.04
+recent 1 correct | evidence % 0 | mass % 2.88
+random 4 correct | evidence % 20.0 | mass % 5.75
+never 1 correct | evidence % None | mass % None
+full 6 correct | evidence % None | mass % None
+mixed all 100 questions
+M1 43 correct | evidence % 8.33 | mass % 44.72
+M2 41 correct | evidence % 5.0 | mass % 41.33
+M3 37 correct | evidence % 3.33 | mass % 40.89
+M4 41 correct | evidence % 10.0 | mass % 44.22
+M5 43 correct | evidence % 10.0 | mass % 41.3
+M6 47 correct | evidence % 21.67 | mass % 45.44
+oracle 64 correct | evidence % 71.67 | mass % 45.6
+recent 31 correct | evidence % 0 | mass % 3.02
+random 29 correct | evidence % 3.33 | mass % 3.78
+never 31 correct | evidence % None | mass % None
+full 55 correct | evidence % None | mass % None
+mixed old 40 questions
+M1 9 correct | evidence % 10.0 | mass % 42.91
+M2 7 correct | evidence % 5.0 | mass % 39.09
+M3 3 correct | evidence % 2.5 | mass % 38.28
+M4 8 correct | evidence % 10.0 | mass % 42.31
+M5 9 correct | evidence % 10.0 | mass % 39.28
+M6 13 correct | evidence % 22.5 | mass % 43.74
+oracle 29 correct | evidence % 70.0 | mass % 43.99
+recent 3 correct | evidence % 0 | mass % 2.85
+random 1 correct | evidence % 0 | mass % 3.65
+never 3 correct | evidence % None | mass % None
+full 22 correct | evidence % None | mass % None
+mixed resident 30 questions
+M1 25 correct | evidence % None | mass % 46.08
+M2 25 correct | evidence % None | mass % 42.8
+M3 25 correct | evidence % None | mass % 42.32
+M4 24 correct | evidence % None | mass % 45.53
+M5 25 correct | evidence % None | mass % 42.58
+M6 25 correct | evidence % None | mass % 46.75
+oracle 26 correct | evidence % None | mass % 46.77
+recent 23 correct | evidence % None | mass % 3.2
+random 23 correct | evidence % None | mass % 3.07
+never 23 correct | evidence % None | mass % None
+full 23 correct | evidence % None | mass % None
+mixed both 20 questions
+M1 0 correct | evidence % 5.0 | mass % 42.57
+M2 0 correct | evidence % 5.0 | mass % 38.88
+M3 0 correct | evidence % 5.0 | mass % 38.84
+M4 0 correct | evidence % 10.0 | mass % 42.07
+M5 0 correct | evidence % 10.0 | mass % 38.53
+M6 0 correct | evidence % 20.0 | mass % 43.31
+oracle 0 correct | evidence % 75.0 | mass % 43.56
+recent 0 correct | evidence % 0 | mass % 2.97
+random 0 correct | evidence % 10.0 | mass % 5.54
+never 0 correct | evidence % None | mass % None
+full 0 correct | evidence % None | mass % None
+mixed independent 10 questions
+M1 9 correct | evidence % None | mass % 52.21
+M2 9 correct | evidence % None | mass % 50.83
+M3 9 correct | evidence % None | mass % 51.15
+M4 9 correct | evidence % None | mass % 52.21
+M5 9 correct | evidence % None | mass % 51.03
+M6 9 correct | evidence % None | mass % 52.6
+oracle 9 correct | evidence % None | mass % 52.6
+recent 5 correct | evidence % None | mass % 3.24
+random 5 correct | evidence % None | mass % 2.95
+never 5 correct | evidence % None | mass % None
+full 10 correct | evidence % None | mass % None

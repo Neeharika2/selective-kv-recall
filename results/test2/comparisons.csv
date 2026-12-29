@@ -1,0 +1,24 @@
+task,comparison,n,points,low95,high95,wins,losses
+synthetic,labels - removed,50,40.0,26.0,54.0,20,0
+synthetic,labels - random,50,40.0,26.0,54.0,20,0
+synthetic,labels - recent,50,40.0,26.0,54.0,20,0
+synthetic,labels - mean,50,0.0,0.0,0.0,0,0
+synthetic,labels - bm25,50,-56.0,-70.0,-40.0,1,29
+synthetic,exact - labels,50,30.0,18.0,42.0,15,0
+synthetic,oracle - labels,50,58.0,44.0,72.0,29,0
+synthetic,evidence - labels,50,60.0,46.0,74.0,30,0
+synthetic,bm25 - removed,50,96.0,90.0,100.0,48,0
+synthetic,evidence - bm25,50,4.0,0.0,10.0,2,0
+locomo,labels - removed,77,11.26,5.72,17.79,15,0
+locomo,labels - random,77,11.7,6.05,18.24,15,1
+locomo,labels - recent,77,10.5,4.41,17.42,14,2
+locomo,labels - mean,77,0.36,-5.16,6.0,5,6
+locomo,labels - bm25,77,-26.94,-36.46,-17.38,5,39
+locomo,exact - labels,77,17.02,9.46,25.05,23,3
+locomo,oracle - labels,77,34.3,25.31,43.29,43,3
+locomo,evidence - labels,77,39.85,29.56,49.64,49,4
+locomo,bm25 - removed,77,38.2,29.18,47.23,47,0
+locomo,evidence - bm25,77,12.9,5.54,20.89,20,6
+locomo,evidence+date - evidence,77,1.99,0.0,4.81,3,0
+locomo,labels+date - labels,77,0.87,0.0,2.25,2,0
+locomo,bm25+date - bm25,77,3.41,0.38,7.4,5,1

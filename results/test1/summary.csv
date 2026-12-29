@@ -1,0 +1,11 @@
+task,condition,n,score,capped_pct,visible_kv_mib
+synthetic,full,50,100.0,0,326.9
+synthetic,removed,50,0.0,0,8.9
+synthetic,random,50,0.0,2.0,16.9
+synthetic,evidence,50,100.0,0,16.9
+synthetic,recent_text,50,0.0,0,8.9
+locomo,full,77,50.7,1.3,589.2
+locomo,removed,77,2.12,0,10.1
+locomo,random,77,1.68,0,18.7
+locomo,evidence,77,53.22,0,18.7
+locomo,recent_text,77,1.45,0,10.1

@@ -1,0 +1,13 @@
+task,comparison,meaning,n,points,low95,high95,wins,losses
+synthetic,full - removed,Cost of removing old KV,50,100.0,100.0,100.0,50,0
+synthetic,evidence - removed,Gain from the right chunks,50,100.0,100.0,100.0,50,0
+synthetic,evidence - random,Right chunks vs random chunks,50,100.0,100.0,100.0,50,0
+synthetic,removed - recent_text,What the running summary remembers,50,0.0,0.0,0.0,0,0
+synthetic,full - evidence,Gap left after recall,50,0.0,0.0,0.0,0,0
+synthetic,full - recent_text,Value of the old text,50,100.0,100.0,100.0,50,0
+locomo,full - removed,Cost of removing old KV,77,48.58,40.49,56.92,62,1
+locomo,evidence - removed,Gain from the right chunks,77,51.1,41.82,59.95,57,0
+locomo,evidence - random,Right chunks vs random chunks,77,51.55,42.15,60.37,57,0
+locomo,removed - recent_text,What the running summary remembers,77,0.67,0.0,1.63,3,0
+locomo,full - evidence,Gap left after recall,77,-2.52,-10.78,5.94,17,19
+locomo,full - recent_text,Value of the old text,77,49.25,41.12,57.46,62,1

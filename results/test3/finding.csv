@@ -1,0 +1,45 @@
+group,selector,n,all_evidence_found,some_evidence_found
+synthetic,first,60,3.3,3.3
+synthetic,bm25,60,76.7,91.7
+synthetic,labels,60,6.7,10.0
+synthetic,oracle,60,65.0,78.3
+synthetic,labels_fixed,60,16.7,18.3
+synthetic,two_step,60,71.7,88.3
+synthetic,labels_minus,60,18.3,21.7
+synthetic,exact,60,25.0,28.3
+synthetic,exact_fixed,60,48.3,65.0
+synthetic,two_step_labels,60,71.7,85.0
+synthetic,two_step_raw,60,70.0,86.7
+locomo,first,77,2.6,3.9
+locomo,bm25,77,24.7,62.3
+locomo,labels,77,3.9,14.3
+locomo,oracle,77,44.2,87.0
+locomo,labels_fixed,77,18.2,53.2
+locomo,two_step,77,46.8,81.8
+locomo,labels_minus,77,13.0,40.3
+locomo,exact,77,15.6,49.4
+locomo,exact_fixed,77,32.5,74.0
+locomo,two_step_labels,77,44.2,74.0
+locomo,two_step_raw,77,33.8,75.3
+"synthetic, same words",first,30,6.7,6.7
+"synthetic, same words",bm25,30,76.7,100
+"synthetic, same words",labels,30,10.0,13.3
+"synthetic, same words",oracle,30,76.7,90.0
+"synthetic, same words",labels_fixed,30,13.3,13.3
+"synthetic, same words",two_step,30,73.3,100
+"synthetic, same words",labels_minus,30,20.0,23.3
+"synthetic, same words",exact,30,26.7,26.7
+"synthetic, same words",exact_fixed,30,60.0,80.0
+"synthetic, same words",two_step_labels,30,80.0,100
+"synthetic, same words",two_step_raw,30,76.7,100
+"synthetic, reworded words",first,30,0,0
+"synthetic, reworded words",bm25,30,76.7,83.3
+"synthetic, reworded words",labels,30,3.3,6.7
+"synthetic, reworded words",oracle,30,53.3,66.7
+"synthetic, reworded words",labels_fixed,30,20.0,23.3
+"synthetic, reworded words",two_step,30,70.0,76.7
+"synthetic, reworded words",labels_minus,30,16.7,20.0
+"synthetic, reworded words",exact,30,23.3,30.0
+"synthetic, reworded words",exact_fixed,30,36.7,50.0
+"synthetic, reworded words",two_step_labels,30,63.3,70.0
+"synthetic, reworded words",two_step_raw,30,63.3,73.3

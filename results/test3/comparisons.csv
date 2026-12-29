@@ -1,0 +1,41 @@
+group,comparison,n,points,low,high,wins,losses
+synthetic,labels_fixed - bm25,60,-71.67,-83.33,-58.33,0,43
+synthetic,two_step - bm25,60,-11.67,-21.67,-3.33,0,7
+synthetic,labels_fixed - labels,60,8.33,-3.33,20.0,8,3
+synthetic,labels_fixed - first,60,15.0,3.33,28.33,11,2
+synthetic,labels - first,60,6.67,0.0,15.0,4,0
+synthetic,bm25 - first,60,86.67,76.67,95.0,52,0
+synthetic,bm25 - removed,60,90.0,81.67,96.67,54,0
+synthetic,evidence - bm25,60,10.0,3.33,18.33,6,0
+synthetic,evidence - two_step,60,21.67,10.0,33.33,13,0
+synthetic,full - bm25,60,8.33,0.0,18.33,6,1
+locomo,labels_fixed - bm25,77,-12.48,-22.56,-2.51,8,20
+locomo,two_step - bm25,77,4.93,-2.99,13.19,15,10
+locomo,labels_fixed - labels,77,14.46,5.05,23.85,27,7
+locomo,labels_fixed - first,77,20.9,11.64,30.83,33,3
+locomo,labels - first,77,6.44,0.65,13.24,10,3
+locomo,bm25 - first,77,33.39,22.11,44.43,44,4
+locomo,bm25 - removed,77,38.2,28.05,48.59,47,0
+locomo,evidence - bm25,77,12.9,4.44,21.66,20,6
+locomo,evidence - two_step,77,7.97,0.3,16.35,17,8
+locomo,full - bm25,77,10.38,0.98,20.19,30,12
+"synthetic, same words",labels_fixed - bm25,30,-83.33,-96.67,-66.67,0,25
+"synthetic, same words",two_step - bm25,30,-10.0,-23.33,0.0,0,3
+"synthetic, same words",labels_fixed - labels,30,0.0,-20.0,20.0,3,3
+"synthetic, same words",labels_fixed - first,30,6.67,-13.33,26.67,4,2
+"synthetic, same words",labels - first,30,6.67,0.0,16.67,2,0
+"synthetic, same words",bm25 - first,30,90.0,76.67,100.0,27,0
+"synthetic, same words",bm25 - removed,30,96.67,86.67,100.0,29,0
+"synthetic, same words",evidence - bm25,30,3.33,0.0,13.33,1,0
+"synthetic, same words",evidence - two_step,30,13.33,0.0,30.0,4,0
+"synthetic, same words",full - bm25,30,0.0,-10.0,10.0,1,1
+"synthetic, reworded words",labels_fixed - bm25,30,-60.0,-80.0,-40.0,0,18
+"synthetic, reworded words",two_step - bm25,30,-13.33,-30.0,0.0,0,4
+"synthetic, reworded words",labels_fixed - labels,30,16.67,3.33,33.33,5,0
+"synthetic, reworded words",labels_fixed - first,30,23.33,6.67,43.33,7,0
+"synthetic, reworded words",labels - first,30,6.67,0.0,20.0,2,0
+"synthetic, reworded words",bm25 - first,30,83.33,66.67,96.67,25,0
+"synthetic, reworded words",bm25 - removed,30,83.33,66.67,96.67,25,0
+"synthetic, reworded words",evidence - bm25,30,16.67,3.33,33.33,5,0
+"synthetic, reworded words",evidence - two_step,30,30.0,13.33,50.0,9,0
+"synthetic, reworded words",full - bm25,30,16.67,3.33,33.33,5,0

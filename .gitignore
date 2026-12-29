@@ -32,3 +32,10 @@ kaggle.json
 /e41/kaggle/E41.ipynb
 /docs/protocol-v1.pdf
 /results/*-kaggle/
+# Contains LoCoMo text
+/r1/kaggle/R1.ipynb
+/q35/kaggle/Q1.ipynb
+/test2/kaggle/Test2.ipynb
+/test3/kaggle/Test3.ipynb
+/test4/kaggle/Test4.ipynb
+/test5/kaggle/Test5.ipynb

@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3.5-4B", "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a", "torch": "2.11.0+cu130", "transformers": "5.20.2", "chunk": 64, "recent": 256, "episodes": 4, "block": 2048, "alpha": 1.3, "layer_weights": [0.238, 0.238, 0.455, 1.135, 1.607, 1.675, 1.362, 1.29], "answers": 3240}

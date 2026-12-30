@@ -2,7 +2,7 @@
 
 Can a language model answer a question about an old conversation turn while keeping only a small part of its KV cache active?
 
-**Latest work:** [Tests 1 to 4 on Qwen3.5-4B](TESTS.md). The text below describes the earlier pilots.
+**Latest work:** [Tests 1 to 10 on Qwen3.5-4B](TESTS.md). The text below describes the earlier pilots.
 
 **Pilot status, 28 December 2026.** Keep the implementation and rerun the main comparison under controlled conditions. The original attention trigger has not passed the first research gate. Text-guided selection is a promising separate experiment.
 

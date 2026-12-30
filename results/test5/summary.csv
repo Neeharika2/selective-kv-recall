@@ -1,0 +1,12 @@
+signal,vs_recent,vs_never,vs_trick,average,skipped_old_pct,skipped_recent_pct,skipped_never_pct,skipped_trick_pct
+search,0.955,0.804,0.503,0.754,10.0,82.759,42.767,9.27
+confidence,0.927,0.477,0.486,0.63,10.0,91.81,9.224,2.809
+summary,0.966,0.551,0.601,0.706,10.0,90.086,9.224,9.551
+"summary, other chat",0.975,0.555,0.578,0.703,10.0,89.224,10.063,7.303
+"summary, recent text only",0.948,0.545,0.607,0.7,10.0,90.086,12.159,7.865
+question only,0.543,0.566,0.632,0.58,10.0,11.207,10.692,12.079
+summary change,0.947,0.53,0.524,0.667,10.0,71.121,11.53,8.989
+hidden state,0.97,0.57,0.61,0.717,10.0,90.517,11.74,5.618
+"hidden state, recent text only",0.95,0.548,0.593,0.697,10.0,90.517,11.95,6.18
+search and confidence,0.977,0.811,0.501,0.763,10.0,93.103,38.784,6.461
+search and summary,0.986,0.735,0.583,0.768,10.0,96.121,29.14,9.27

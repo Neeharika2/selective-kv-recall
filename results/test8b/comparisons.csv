@@ -1,0 +1,17 @@
+model,comparison,points,low,high,wins,losses
+qwen25,ours_block - epi_block,19.7,13.9,25.4,84,28
+qwen25,ours - epi_full,23.5,18.0,29.5,84,23
+qwen25,ours_block - epi_block_4k,13.5,8.4,19.0,68,31
+qwen25,ours - epi_full_4k,13.1,8.0,18.7,67,34
+qwen25,ours - exact,6.7,2.3,11.2,57,36
+qwen25,full - ours,-0.3,-5.1,4.5,49,41
+qwen25,full - ours_block,0.8,-3.6,5.1,46,41
+qwen25,epi_even_4k - epi_full_4k,-5.2,-9.0,-1.6,24,49
+qwen35,ours_block - epi_block,38.2,31.5,45.0,109,25
+qwen35,ours - epi_full,39.0,32.8,45.2,115,12
+qwen35,ours_block - epi_block_4k,25.4,18.8,32.2,91,24
+qwen35,ours - epi_full_4k,25.6,19.4,31.9,93,28
+qwen35,ours - exact,0.2,-4.5,4.8,41,47
+qwen35,full - ours,1.7,-2.6,6.0,44,33
+qwen35,full - ours_block,-0.8,-5.2,3.6,39,35
+qwen35,epi_even_4k - epi_full_4k,4.4,0.4,8.3,31,23

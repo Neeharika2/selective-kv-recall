@@ -1,0 +1,4 @@
+chats_joined,tokens,index_s,text_kib,full_read_s,full_read_peak_mib,full_state_mib,ours_read_s,ours_read_peak_mib,ours_state_mib,ours_cpu_mib
+1,21363.4,0.4,83.2,20.5,1109.6,717.0,19.9,412.0,59.1,667.8
+2,42712.8,0.5,165.8,54.6,2155.4,1384.2,33.9,412.0,59.1,1335.0
+4,85411.6,1.0,331.6,155.7,4221.6,2718.8,68.6,412.0,59.0,2669.0

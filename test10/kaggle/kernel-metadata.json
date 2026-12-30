@@ -1,0 +1,17 @@
+{
+  "id": "neeharika1220/kv-test10-compress-and-close-gaps",
+  "title": "KV Test10 compress and close gaps",
+  "code_file": "Test10.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3.5-4B", "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a", "dtype": "torch.float16", "torch": "2.11.0+cu130", "transformers": "5.20.2", "weights_mib": 8030, "same_as_test8b": [104, 105]}

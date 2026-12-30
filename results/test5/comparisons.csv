@@ -1,0 +1,15 @@
+signal,against,on,gain,low,high
+summary,search,average,-0.048,-0.074,-0.021
+summary,search,trick,0.099,0.053,0.148
+summary,confidence,average,0.076,0.043,0.107
+summary,confidence,trick,0.115,0.062,0.164
+summary,"summary, recent text only",average,0.006,-0.008,0.02
+summary,"summary, recent text only",trick,-0.006,-0.025,0.013
+summary,question only,average,0.126,0.101,0.152
+summary,question only,trick,-0.031,-0.058,-0.002
+summary,"summary, other chat",average,0.004,-0.006,0.013
+summary,"summary, other chat",trick,0.024,0.005,0.042
+search and summary,search,average,0.014,-0.003,0.031
+search and summary,search,trick,0.08,0.049,0.115
+search and summary,search and confidence,average,0.005,-0.012,0.021
+search and summary,search and confidence,trick,0.082,0.051,0.113
